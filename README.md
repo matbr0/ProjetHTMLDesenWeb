@@ -1,0 +1,5 @@
+[cadastro.html](https://github.com/user-attachments/files/27089959/cadastro.html)
+# ProjetHTMLDesenWeb[cadastropacientes.html](https://github.com/user-attachments/files/27089960/cadastropacientes.html)[SobreAutor.html](https://github.com/user-attachments/files/27089965/SobreAutor.html)
+[PagInicial.html](https://github.com/user-attachments/files/27089964/PagInicial.html)
+[login.html](https://github.com/user-attachments/files/27089962/login.html)
+[Detalhes.html](https://github.com/user-attachments/files/27089961/Detalhes.html)
